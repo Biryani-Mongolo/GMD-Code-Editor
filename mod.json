@@ -1,0 +1,14 @@
+{
+  "geode": "4.4.0",
+  "gd": {
+    "win": "2.2081",
+    "android": "2.2081",
+    "mac": "2.2081",
+    "ios": "2.2081"
+  },
+  "version": "v1.0.0",
+  "id": "gmdcodeeditor.code-editor",
+  "name": "GMD Code Editor",
+  "developer": "GMDCodeEditor",
+  "description": "Open the Code button in the editor pause menu to view and edit the level's raw code. Changes apply the next time you open the level in the editor."
+}
